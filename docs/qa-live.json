@@ -1,0 +1,3437 @@
+{
+ "base": "https://water-clock.pages.dev",
+ "widths": [
+  320,
+  360,
+  375,
+  390,
+  414,
+  768,
+  1024,
+  1280,
+  1440
+ ],
+ "pages": {
+  "/": [
+   {
+    "scrollW": 320,
+    "innerW": 320,
+    "innerH": 812,
+    "controls": 46,
+    "minControlH": 36,
+    "under36": [],
+    "contrast": {
+     ".hook": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".model-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "18px"
+     },
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "38px"
+     },
+     ".stop-suffix": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".sub-line": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13.5px"
+     },
+     ".sub-line .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".progress-line": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".badge": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".btn-primary": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "17px"
+     },
+     ".ics-row .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".rack-dur": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".rack-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".rack-dur .stop": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "10.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".mode-switch button[aria-pressed='true']": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "13px"
+     },
+     ".mode-switch button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".night-chips button[aria-pressed='true']": {
+      "ratio": 5.69,
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(46, 111, 126)",
+      "size": "12.5px"
+     },
+     ".night-chips button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "02:41",
+    "fold": {
+     "scene": 57,
+     "btnBottom": 554,
+     "icsBottom": 624,
+     "hookTop": 65
+    },
+    "docH": 6634,
+    "width": 320,
+    "errors": []
+   },
+   {
+    "scrollW": 360,
+    "innerW": 360,
+    "innerH": 812,
+    "controls": 46,
+    "minControlH": 36,
+    "under36": [],
+    "contrast": {
+     ".hook": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".model-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "18px"
+     },
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "52.2px"
+     },
+     ".stop-suffix": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "17px"
+     },
+     ".sub-line": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13.5px"
+     },
+     ".sub-line .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".progress-line": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".badge": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".btn-primary": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "17px"
+     },
+     ".ics-row .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".rack-dur": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".rack-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".rack-dur .stop": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "10.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".mode-switch button[aria-pressed='true']": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "13px"
+     },
+     ".mode-switch button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".night-chips button[aria-pressed='true']": {
+      "ratio": 5.69,
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(46, 111, 126)",
+      "size": "12.5px"
+     },
+     ".night-chips button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "02:41",
+    "fold": {
+     "scene": 57,
+     "btnBottom": 584,
+     "icsBottom": 654,
+     "hookTop": 65
+    },
+    "docH": 5844,
+    "width": 360,
+    "errors": []
+   },
+   {
+    "scrollW": 375,
+    "innerW": 375,
+    "innerH": 812,
+    "controls": 46,
+    "minControlH": 36,
+    "under36": [],
+    "contrast": {
+     ".hook": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".model-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "18px"
+     },
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "54.375px"
+     },
+     ".stop-suffix": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "17px"
+     },
+     ".sub-line": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13.5px"
+     },
+     ".sub-line .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".progress-line": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".badge": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".btn-primary": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "17px"
+     },
+     ".ics-row .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".rack-dur": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".rack-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".rack-dur .stop": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "10.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".mode-switch button[aria-pressed='true']": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "13px"
+     },
+     ".mode-switch button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".night-chips button[aria-pressed='true']": {
+      "ratio": 5.69,
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(46, 111, 126)",
+      "size": "12.5px"
+     },
+     ".night-chips button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "02:41",
+    "fold": {
+     "scene": 57,
+     "btnBottom": 584,
+     "icsBottom": 654,
+     "hookTop": 65
+    },
+    "docH": 5760,
+    "width": 375,
+    "errors": []
+   },
+   {
+    "scrollW": 390,
+    "innerW": 390,
+    "innerH": 812,
+    "controls": 46,
+    "minControlH": 36,
+    "under36": [],
+    "contrast": {
+     ".hook": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".model-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "18px"
+     },
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "56.55px"
+     },
+     ".stop-suffix": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "17px"
+     },
+     ".sub-line": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13.5px"
+     },
+     ".sub-line .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".progress-line": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".badge": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".btn-primary": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "17px"
+     },
+     ".ics-row .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".rack-dur": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".rack-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".rack-dur .stop": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "10.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".mode-switch button[aria-pressed='true']": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "13px"
+     },
+     ".mode-switch button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".night-chips button[aria-pressed='true']": {
+      "ratio": 5.69,
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(46, 111, 126)",
+      "size": "12.5px"
+     },
+     ".night-chips button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "02:41",
+    "fold": {
+     "scene": 57,
+     "btnBottom": 564,
+     "icsBottom": 634,
+     "hookTop": 65
+    },
+    "docH": 5507,
+    "width": 390,
+    "errors": []
+   },
+   {
+    "scrollW": 414,
+    "innerW": 414,
+    "innerH": 812,
+    "controls": 46,
+    "minControlH": 36,
+    "under36": [],
+    "contrast": {
+     ".hook": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".model-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "18px"
+     },
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "60.03px"
+     },
+     ".stop-suffix": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "17px"
+     },
+     ".sub-line": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13.5px"
+     },
+     ".sub-line .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".progress-line": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".badge": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".btn-primary": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "17px"
+     },
+     ".ics-row .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".rack-dur": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".rack-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".rack-dur .stop": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "10.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".mode-switch button[aria-pressed='true']": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "13px"
+     },
+     ".mode-switch button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".night-chips button[aria-pressed='true']": {
+      "ratio": 5.69,
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(46, 111, 126)",
+      "size": "12.5px"
+     },
+     ".night-chips button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "02:41",
+    "fold": {
+     "scene": 57,
+     "btnBottom": 564,
+     "icsBottom": 634,
+     "hookTop": 65
+    },
+    "docH": 5270,
+    "width": 414,
+    "errors": []
+   },
+   {
+    "scrollW": 768,
+    "innerW": 768,
+    "innerH": 720,
+    "controls": 46,
+    "minControlH": 36,
+    "under36": [],
+    "contrast": {
+     ".hook": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".model-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "21px"
+     },
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "72px"
+     },
+     ".stop-suffix": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "17px"
+     },
+     ".sub-line": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".sub-line .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".progress-line": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".badge": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".btn-primary": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "17px"
+     },
+     ".ics-row .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".rack-dur": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".rack-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".rack-dur .stop": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "10.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".mode-switch button[aria-pressed='true']": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "13px"
+     },
+     ".mode-switch button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".night-chips button[aria-pressed='true']": {
+      "ratio": 5.69,
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(46, 111, 126)",
+      "size": "12.5px"
+     },
+     ".night-chips button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "02:41",
+    "fold": {
+     "scene": 57,
+     "btnBottom": 604,
+     "icsBottom": 650,
+     "hookTop": 65
+    },
+    "docH": 4367,
+    "width": 768,
+    "errors": []
+   },
+   {
+    "scrollW": 1024,
+    "innerW": 1024,
+    "innerH": 720,
+    "controls": 46,
+    "minControlH": 36,
+    "under36": [],
+    "contrast": {
+     ".hook": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".model-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "21px"
+     },
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "72px"
+     },
+     ".stop-suffix": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "17px"
+     },
+     ".sub-line": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".sub-line .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".progress-line": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".badge": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".btn-primary": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "17px"
+     },
+     ".ics-row .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".rack-dur": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".rack-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".rack-dur .stop": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "10.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".mode-switch button[aria-pressed='true']": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "13px"
+     },
+     ".mode-switch button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".night-chips button[aria-pressed='true']": {
+      "ratio": 5.69,
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(46, 111, 126)",
+      "size": "12.5px"
+     },
+     ".night-chips button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "02:41",
+    "fold": {
+     "scene": 57,
+     "btnBottom": 604,
+     "icsBottom": 650,
+     "hookTop": 65
+    },
+    "docH": 4367,
+    "width": 1024,
+    "errors": []
+   },
+   {
+    "scrollW": 1280,
+    "innerW": 1280,
+    "innerH": 720,
+    "controls": 46,
+    "minControlH": 36,
+    "under36": [],
+    "contrast": {
+     ".hook": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".model-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "21px"
+     },
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "72px"
+     },
+     ".stop-suffix": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "17px"
+     },
+     ".sub-line": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".sub-line .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".progress-line": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".badge": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".btn-primary": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "17px"
+     },
+     ".ics-row .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".rack-dur": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".rack-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".rack-dur .stop": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "10.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".mode-switch button[aria-pressed='true']": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "13px"
+     },
+     ".mode-switch button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".night-chips button[aria-pressed='true']": {
+      "ratio": 5.69,
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(46, 111, 126)",
+      "size": "12.5px"
+     },
+     ".night-chips button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "02:41",
+    "fold": {
+     "scene": 57,
+     "btnBottom": 604,
+     "icsBottom": 650,
+     "hookTop": 65
+    },
+    "docH": 4367,
+    "width": 1280,
+    "errors": []
+   },
+   {
+    "scrollW": 1440,
+    "innerW": 1440,
+    "innerH": 720,
+    "controls": 46,
+    "minControlH": 36,
+    "under36": [],
+    "contrast": {
+     ".hook": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".model-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "21px"
+     },
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "72px"
+     },
+     ".stop-suffix": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "17px"
+     },
+     ".sub-line": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".sub-line .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".progress-line": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".badge": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".btn-primary": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "17px"
+     },
+     ".ics-row .muted": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".rack-dur": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11.5px"
+     },
+     ".rack-name": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".rack-dur .stop": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "10.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".mode-switch button[aria-pressed='true']": {
+      "ratio": 15.19,
+      "color": "rgb(243, 245, 242)",
+      "bg": "rgb(23, 32, 29)",
+      "size": "13px"
+     },
+     ".mode-switch button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "13px"
+     },
+     ".night-chips button[aria-pressed='true']": {
+      "ratio": 5.69,
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(46, 111, 126)",
+      "size": "12.5px"
+     },
+     ".night-chips button[aria-pressed='false']": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "02:41",
+    "fold": {
+     "scene": 57,
+     "btnBottom": 604,
+     "icsBottom": 650,
+     "hookTop": 65
+    },
+    "docH": 4367,
+    "width": 1440,
+    "errors": []
+   }
+  ],
+  "/d/shinil-slim-13l/": [
+   {
+    "scrollW": 320,
+    "innerW": 320,
+    "innerH": 812,
+    "controls": 11,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "26px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "신일 슬림 13L · 02:41에 멈춤",
+    "fold": {},
+    "docH": 1698,
+    "width": 320,
+    "errors": []
+   },
+   {
+    "scrollW": 360,
+    "innerW": 360,
+    "innerH": 812,
+    "controls": 11,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "26px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "신일 슬림 13L · 02:41에 멈춤",
+    "fold": {},
+    "docH": 1492,
+    "width": 360,
+    "errors": []
+   },
+   {
+    "scrollW": 375,
+    "innerW": 375,
+    "innerH": 812,
+    "controls": 11,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "26.25px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "신일 슬림 13L · 02:41에 멈춤",
+    "fold": {},
+    "docH": 1473,
+    "width": 375,
+    "errors": []
+   },
+   {
+    "scrollW": 390,
+    "innerW": 390,
+    "innerH": 812,
+    "controls": 11,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "27.3px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "신일 슬림 13L · 02:41에 멈춤",
+    "fold": {},
+    "docH": 1475,
+    "width": 390,
+    "errors": []
+   },
+   {
+    "scrollW": 414,
+    "innerW": 414,
+    "innerH": 812,
+    "controls": 11,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "28.98px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "신일 슬림 13L · 02:41에 멈춤",
+    "fold": {},
+    "docH": 1434,
+    "width": 414,
+    "errors": []
+   },
+   {
+    "scrollW": 768,
+    "innerW": 768,
+    "innerH": 720,
+    "controls": 11,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "38px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "신일 슬림 13L · 02:41에 멈춤",
+    "fold": {},
+    "docH": 1177,
+    "width": 768,
+    "errors": []
+   },
+   {
+    "scrollW": 1024,
+    "innerW": 1024,
+    "innerH": 720,
+    "controls": 11,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "38px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "신일 슬림 13L · 02:41에 멈춤",
+    "fold": {},
+    "docH": 1177,
+    "width": 1024,
+    "errors": []
+   },
+   {
+    "scrollW": 1280,
+    "innerW": 1280,
+    "innerH": 720,
+    "controls": 11,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "38px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "신일 슬림 13L · 02:41에 멈춤",
+    "fold": {},
+    "docH": 1177,
+    "width": 1280,
+    "errors": []
+   },
+   {
+    "scrollW": 1440,
+    "innerW": 1440,
+    "innerH": 720,
+    "controls": 11,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".stop-time": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "38px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "신일 슬림 13L · 02:41에 멈춤",
+    "fold": {},
+    "docH": 1177,
+    "width": 1440,
+    "errors": []
+   }
+  ],
+  "/q/home-air-best-humidity/": [
+   {
+    "scrollW": 320,
+    "innerW": 320,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「제습기 어디 브랜드가 좋아?」",
+    "fold": {},
+    "docH": 3563,
+    "width": 320,
+    "errors": []
+   },
+   {
+    "scrollW": 360,
+    "innerW": 360,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「제습기 어디 브랜드가 좋아?」",
+    "fold": {},
+    "docH": 3123,
+    "width": 360,
+    "errors": []
+   },
+   {
+    "scrollW": 375,
+    "innerW": 375,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「제습기 어디 브랜드가 좋아?」",
+    "fold": {},
+    "docH": 2993,
+    "width": 375,
+    "errors": []
+   },
+   {
+    "scrollW": 390,
+    "innerW": 390,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「제습기 어디 브랜드가 좋아?」",
+    "fold": {},
+    "docH": 2951,
+    "width": 390,
+    "errors": []
+   },
+   {
+    "scrollW": 414,
+    "innerW": 414,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「제습기 어디 브랜드가 좋아?」",
+    "fold": {},
+    "docH": 2844,
+    "width": 414,
+    "errors": []
+   },
+   {
+    "scrollW": 768,
+    "innerW": 768,
+    "innerH": 720,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「제습기 어디 브랜드가 좋아?」",
+    "fold": {},
+    "docH": 2030,
+    "width": 768,
+    "errors": []
+   },
+   {
+    "scrollW": 1024,
+    "innerW": 1024,
+    "innerH": 720,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「제습기 어디 브랜드가 좋아?」",
+    "fold": {},
+    "docH": 2030,
+    "width": 1024,
+    "errors": []
+   },
+   {
+    "scrollW": 1280,
+    "innerW": 1280,
+    "innerH": 720,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「제습기 어디 브랜드가 좋아?」",
+    "fold": {},
+    "docH": 2030,
+    "width": 1280,
+    "errors": []
+   },
+   {
+    "scrollW": 1440,
+    "innerW": 1440,
+    "innerH": 720,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「제습기 어디 브랜드가 좋아?」",
+    "fold": {},
+    "docH": 2030,
+    "width": 1440,
+    "errors": []
+   }
+  ],
+  "/q/home-air-best-humidity-2/": [
+   {
+    "scrollW": 320,
+    "innerW": 320,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「가열식 가습기 추천해 줘」",
+    "fold": {},
+    "docH": 3486,
+    "width": 320,
+    "errors": []
+   },
+   {
+    "scrollW": 360,
+    "innerW": 360,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「가열식 가습기 추천해 줘」",
+    "fold": {},
+    "docH": 3013,
+    "width": 360,
+    "errors": []
+   },
+   {
+    "scrollW": 375,
+    "innerW": 375,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「가열식 가습기 추천해 줘」",
+    "fold": {},
+    "docH": 2946,
+    "width": 375,
+    "errors": []
+   },
+   {
+    "scrollW": 390,
+    "innerW": 390,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「가열식 가습기 추천해 줘」",
+    "fold": {},
+    "docH": 2861,
+    "width": 390,
+    "errors": []
+   },
+   {
+    "scrollW": 414,
+    "innerW": 414,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「가열식 가습기 추천해 줘」",
+    "fold": {},
+    "docH": 2821,
+    "width": 414,
+    "errors": []
+   },
+   {
+    "scrollW": 768,
+    "innerW": 768,
+    "innerH": 720,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「가열식 가습기 추천해 줘」",
+    "fold": {},
+    "docH": 2026,
+    "width": 768,
+    "errors": []
+   },
+   {
+    "scrollW": 1024,
+    "innerW": 1024,
+    "innerH": 720,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「가열식 가습기 추천해 줘」",
+    "fold": {},
+    "docH": 2026,
+    "width": 1024,
+    "errors": []
+   },
+   {
+    "scrollW": 1280,
+    "innerW": 1280,
+    "innerH": 720,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「가열식 가습기 추천해 줘」",
+    "fold": {},
+    "docH": 2026,
+    "width": 1280,
+    "errors": []
+   },
+   {
+    "scrollW": 1440,
+    "innerW": 1440,
+    "innerH": 720,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".facts li": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "14px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "「가열식 가습기 추천해 줘」",
+    "fold": {},
+    "docH": 2026,
+    "width": 1440,
+    "errors": []
+   }
+  ],
+  "/c/products-home-air/": [
+   {
+    "scrollW": 320,
+    "innerW": 320,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "공기청정기 및 냉난방 가전",
+    "fold": {},
+    "docH": 2862,
+    "width": 320,
+    "errors": []
+   },
+   {
+    "scrollW": 360,
+    "innerW": 360,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "공기청정기 및 냉난방 가전",
+    "fold": {},
+    "docH": 2664,
+    "width": 360,
+    "errors": []
+   },
+   {
+    "scrollW": 375,
+    "innerW": 375,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "공기청정기 및 냉난방 가전",
+    "fold": {},
+    "docH": 2602,
+    "width": 375,
+    "errors": []
+   },
+   {
+    "scrollW": 390,
+    "innerW": 390,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "공기청정기 및 냉난방 가전",
+    "fold": {},
+    "docH": 2536,
+    "width": 390,
+    "errors": []
+   },
+   {
+    "scrollW": 414,
+    "innerW": 414,
+    "innerH": 812,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "공기청정기 및 냉난방 가전",
+    "fold": {},
+    "docH": 2497,
+    "width": 414,
+    "errors": []
+   },
+   {
+    "scrollW": 768,
+    "innerW": 768,
+    "innerH": 720,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "공기청정기 및 냉난방 가전",
+    "fold": {},
+    "docH": 1987,
+    "width": 768,
+    "errors": []
+   },
+   {
+    "scrollW": 1024,
+    "innerW": 1024,
+    "innerH": 720,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "공기청정기 및 냉난방 가전",
+    "fold": {},
+    "docH": 1987,
+    "width": 1024,
+    "errors": []
+   },
+   {
+    "scrollW": 1280,
+    "innerW": 1280,
+    "innerH": 720,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "공기청정기 및 냉난방 가전",
+    "fold": {},
+    "docH": 1987,
+    "width": 1280,
+    "errors": []
+   },
+   {
+    "scrollW": 1440,
+    "innerW": 1440,
+    "innerH": 720,
+    "controls": 3,
+    "minControlH": 36.8,
+    "under36": [],
+    "contrast": {
+     ".sec-kicker": {
+      "ratio": 7.77,
+      "color": "rgb(31, 83, 96)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "11px"
+     },
+     ".small": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12.5px"
+     },
+     ".src-line": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".foot": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     },
+     ".doc-lede": {
+      "ratio": 15.19,
+      "color": "rgb(23, 32, 29)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "15px"
+     },
+     ".crumb": {
+      "ratio": 5.67,
+      "color": "rgb(86, 100, 94)",
+      "bg": "rgb(243, 245, 242)",
+      "size": "12px"
+     }
+    },
+    "fontSerif": true,
+    "h1": "공기청정기 및 냉난방 가전",
+    "fold": {},
+    "docH": 1987,
+    "width": 1440,
+    "errors": []
+   }
+  ]
+ }
+}

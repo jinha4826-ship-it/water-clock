@@ -438,7 +438,10 @@ def main():
             "leaders": cat_raw["category"].get("leaders", []),
             "brands": cat_raw["category"].get("brands"),
         },
-        "questions": qs_raw.get("questions", []),
+        "questions": [
+            {"slug": q.get("slug"), "text": q.get("text"), "status": q.get("status")}
+            for q in qs_raw.get("questions", [])
+        ],
         "runs": [
             {"week_start": r.get("week_start"), "status": r.get("status"),
              "questions_completed": r.get("questions_completed"), "questions_total": r.get("questions_total")}
