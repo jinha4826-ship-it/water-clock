@@ -69,7 +69,7 @@
   function parseStart(s) { var a = String(s || "23:00").split(":"); return (parseInt(a[0], 10) || 0) * 60 + (parseInt(a[1], 10) || 0); }
   function fmtClock(total) {
     total = ((total % 1440) + 1440) % 1440;
-    var h = Math.floor(total / 60), m = total % 60;
+    var h = Math.floor(total / 60), m = Math.floor(total % 60);
     return (h < 10 ? "0" : "") + h + ":" + (m < 10 ? "0" : "") + m;
   }
   function hm(min) {
