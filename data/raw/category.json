@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.3",
+  "week_start": null,
+  "measured_at": null,
+  "generated_at": "2027-01-01T00:20:43.568Z"
+ },
+ "category": {
+  "key": "products-home-air",
+  "name_ko": "공기청정기 및 냉난방 가전",
+  "name_en": "Air Purifiers & Climate Appliances",
+  "name_ja": "空気清浄機・空調家電",
+  "level": 3,
+  "geo_mode": null,
+  "parent_key": "products-home",
+  "questions": 8,
+  "regional_questions": 0,
+  "brands": 332,
+  "leaders": [
+   {
+    "id": "8797a3d9-93b6-4e3c-a97c-d4d658fb43c2",
+    "slug": "lg전자",
+    "name": "LG전자",
+    "score": 142.4834
+   },
+   {
+    "id": "66f236fa-78c8-4682-9788-9d63d4f88970",
+    "slug": "위닉스",
+    "name": "위닉스",
+    "score": 112.9658
+   },
+   {
+    "id": "c3e7a21a-e944-438b-acd0-09ec23793a60",
+    "slug": "samsung-electronics-2",
+    "name": "Samsung Electronics",
+    "score": 101.0744
+   }
+  ],
+  "match": null
+ }
+}
