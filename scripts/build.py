@@ -646,11 +646,24 @@ def build_model_pages():
         label = md["label"]
         for m in md["models"]:
             f = stage_facts(m, mode_key)
-            title = f'{m["name"]} {label} — 밤 8시간이면 {f["stop"]}에 {"멈춤" if f["verdict"] == "fail" else ("참" if f["verdict"] == "exact" else "물통 " + str(round(f["frac"] * 100)) + "%")} · 물 시계'
-            desc = (f'{m["name"]}({m["model_no"]}) 물통 {fmt_l(m["tank_l"])}'
-                    + (f'· 하루 제습량 {m["daily_l"]:g}L' if mode_key == "dehumidifier" else f'· 가습량 {m["rate_ml_h"]}mL/h')
-                    + f'. 23:00에 켜면 {hm(m["duration_min"])} 뒤 {f["stop"]}에 {"멈춥니다" if f["verdict"] == "fail" else ("물통이 가득 찹니다" if f["verdict"] == "exact" else "물통이 " + str(round(f["frac"] * 100)) + "% 차 있습니다")}. '
-                    f'GenRank.com {md["question"]["week_start"]}주 측정 답 원문과 제조사 스펙 기준.')
+            if f["verdict"] == "fail":
+                title = f'{m["name"]} {label} — 밤 8시간이면 {f["stop"]}에 멈춤 · 물 시계'
+                desc = (f'{m["name"]}({m["model_no"]}) 물통 {fmt_l(m["tank_l"])}'
+                        + (f'· 하루 제습량 {m["daily_l"]:g}L' if mode_key == "dehumidifier" else f'· 가습량 {m["rate_ml_h"]}mL/h')
+                        + f'. 23:00에 켜면 {hm(m["duration_min"])} 뒤 {f["stop"]}에 멈춥니다(밤 8시간 못 버팀). '
+                        f'GenRank.com {md["question"]["week_start"]}주 측정 답 원문과 제조사 스펙 기준.')
+            elif f["verdict"] == "exact":
+                title = f'{m["name"]} {label} — 밤 8시간이면 {f["wake"]}에 딱 참 · 물 시계'
+                desc = (f'{m["name"]}({m["model_no"]}) 물통 {fmt_l(m["tank_l"])}'
+                        + (f'· 하루 제습량 {m["daily_l"]:g}L' if mode_key == "dehumidifier" else f'· 가습량 {m["rate_ml_h"]}mL/h')
+                        + f'. 23:00에 켜면 {hm(m["duration_min"])} 뒤 {f["stop"]}에 물통이 가득 찹니다(밤 8시간에 딱 참). '
+                        f'GenRank.com {md["question"]["week_start"]}주 측정 답 원문과 제조사 스펙 기준.')
+            else:
+                title = f'{m["name"]} {label} — 밤 8시간이 끝나는 {f["wake"]}에 물통 {round(f["frac"] * 100)}% · 물 시계'
+                desc = (f'{m["name"]}({m["model_no"]}) 물통 {fmt_l(m["tank_l"])}'
+                        + (f'· 하루 제습량 {m["daily_l"]:g}L' if mode_key == "dehumidifier" else f'· 가습량 {m["rate_ml_h"]}mL/h')
+                        + f'. 23:00에 켜면 {hm(m["duration_min"])} 뒤 {f["stop"]}에 가득 차고, 밤 8시간이 끝나는 {f["wake"]}에는 {round(f["frac"] * 100)}% 차 있습니다(밤새 버팀). '
+                        f'GenRank.com {md["question"]["week_start"]}주 측정 답 원문과 제조사 스펙 기준.')
             og = f'/og/d-{m["id"]}.png'
             path = m["url"]
             body = (
