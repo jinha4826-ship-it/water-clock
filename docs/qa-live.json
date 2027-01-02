@@ -164,11 +164,11 @@
     "h1": "02:41",
     "fold": {
      "scene": 57,
-     "btnBottom": 554,
-     "icsBottom": 624,
+     "btnBottom": 812,
+     "icsBottom": 574,
      "hookTop": 65
     },
-    "docH": 6634,
+    "docH": 7061,
     "width": 320,
     "errors": []
    },
@@ -323,11 +323,11 @@
     "h1": "02:41",
     "fold": {
      "scene": 57,
-     "btnBottom": 584,
-     "icsBottom": 654,
+     "btnBottom": 797,
+     "icsBottom": 559,
      "hookTop": 65
     },
-    "docH": 5844,
+    "docH": 6186,
     "width": 360,
     "errors": []
    },
@@ -482,11 +482,11 @@
     "h1": "02:41",
     "fold": {
      "scene": 57,
-     "btnBottom": 584,
-     "icsBottom": 654,
+     "btnBottom": 797,
+     "icsBottom": 559,
      "hookTop": 65
     },
-    "docH": 5760,
+    "docH": 6102,
     "width": 375,
     "errors": []
    },
@@ -641,11 +641,11 @@
     "h1": "02:41",
     "fold": {
      "scene": 57,
-     "btnBottom": 564,
-     "icsBottom": 634,
+     "btnBottom": 777,
+     "icsBottom": 559,
      "hookTop": 65
     },
-    "docH": 5507,
+    "docH": 5830,
     "width": 390,
     "errors": []
    },
@@ -800,11 +800,11 @@
     "h1": "02:41",
     "fold": {
      "scene": 57,
-     "btnBottom": 564,
-     "icsBottom": 634,
+     "btnBottom": 777,
+     "icsBottom": 559,
      "hookTop": 65
     },
-    "docH": 5270,
+    "docH": 5593,
     "width": 414,
     "errors": []
    },
@@ -959,11 +959,11 @@
     "h1": "02:41",
     "fold": {
      "scene": 57,
-     "btnBottom": 604,
-     "icsBottom": 650,
+     "btnBottom": 733,
+     "icsBottom": 536,
      "hookTop": 65
     },
-    "docH": 4367,
+    "docH": 4567,
     "width": 768,
     "errors": []
    },
@@ -1118,11 +1118,11 @@
     "h1": "02:41",
     "fold": {
      "scene": 57,
-     "btnBottom": 604,
-     "icsBottom": 650,
+     "btnBottom": 733,
+     "icsBottom": 536,
      "hookTop": 65
     },
-    "docH": 4367,
+    "docH": 4567,
     "width": 1024,
     "errors": []
    },
@@ -1277,11 +1277,11 @@
     "h1": "02:41",
     "fold": {
      "scene": 57,
-     "btnBottom": 604,
-     "icsBottom": 650,
+     "btnBottom": 733,
+     "icsBottom": 536,
      "hookTop": 65
     },
-    "docH": 4367,
+    "docH": 4567,
     "width": 1280,
     "errors": []
    },
@@ -1436,11 +1436,11 @@
     "h1": "02:41",
     "fold": {
      "scene": 57,
-     "btnBottom": 604,
-     "icsBottom": 650,
+     "btnBottom": 733,
+     "icsBottom": 536,
      "hookTop": 65
     },
-    "docH": 4367,
+    "docH": 4567,
     "width": 1440,
     "errors": []
    }
@@ -1494,7 +1494,7 @@
     "fontSerif": true,
     "h1": "신일 슬림 13L · 02:41에 멈춤",
     "fold": {},
-    "docH": 1698,
+    "docH": 1715,
     "width": 320,
     "errors": []
    },
@@ -1546,7 +1546,7 @@
     "fontSerif": true,
     "h1": "신일 슬림 13L · 02:41에 멈춤",
     "fold": {},
-    "docH": 1492,
+    "docH": 1510,
     "width": 360,
     "errors": []
    },
@@ -1598,7 +1598,7 @@
     "fontSerif": true,
     "h1": "신일 슬림 13L · 02:41에 멈춤",
     "fold": {},
-    "docH": 1473,
+    "docH": 1491,
     "width": 375,
     "errors": []
    },
@@ -1650,7 +1650,7 @@
     "fontSerif": true,
     "h1": "신일 슬림 13L · 02:41에 멈춤",
     "fold": {},
-    "docH": 1475,
+    "docH": 1492,
     "width": 390,
     "errors": []
    },
@@ -1702,7 +1702,7 @@
     "fontSerif": true,
     "h1": "신일 슬림 13L · 02:41에 멈춤",
     "fold": {},
-    "docH": 1434,
+    "docH": 1452,
     "width": 414,
     "errors": []
    },
@@ -1754,7 +1754,7 @@
     "fontSerif": true,
     "h1": "신일 슬림 13L · 02:41에 멈춤",
     "fold": {},
-    "docH": 1177,
+    "docH": 1194,
     "width": 768,
     "errors": []
    },
@@ -1806,7 +1806,7 @@
     "fontSerif": true,
     "h1": "신일 슬림 13L · 02:41에 멈춤",
     "fold": {},
-    "docH": 1177,
+    "docH": 1194,
     "width": 1024,
     "errors": []
    },
@@ -1858,7 +1858,7 @@
     "fontSerif": true,
     "h1": "신일 슬림 13L · 02:41에 멈춤",
     "fold": {},
-    "docH": 1177,
+    "docH": 1194,
     "width": 1280,
     "errors": []
    },
@@ -1910,7 +1910,7 @@
     "fontSerif": true,
     "h1": "신일 슬림 13L · 02:41에 멈춤",
     "fold": {},
-    "docH": 1177,
+    "docH": 1194,
     "width": 1440,
     "errors": []
    }
@@ -1970,7 +1970,7 @@
     "fontSerif": true,
     "h1": "「제습기 어디 브랜드가 좋아?」",
     "fold": {},
-    "docH": 3563,
+    "docH": 3697,
     "width": 320,
     "errors": []
    },
@@ -2028,7 +2028,7 @@
     "fontSerif": true,
     "h1": "「제습기 어디 브랜드가 좋아?」",
     "fold": {},
-    "docH": 3123,
+    "docH": 3237,
     "width": 360,
     "errors": []
    },
@@ -2086,7 +2086,7 @@
     "fontSerif": true,
     "h1": "「제습기 어디 브랜드가 좋아?」",
     "fold": {},
-    "docH": 2993,
+    "docH": 3108,
     "width": 375,
     "errors": []
    },
@@ -2144,7 +2144,7 @@
     "fontSerif": true,
     "h1": "「제습기 어디 브랜드가 좋아?」",
     "fold": {},
-    "docH": 2951,
+    "docH": 3046,
     "width": 390,
     "errors": []
    },
@@ -2202,7 +2202,7 @@
     "fontSerif": true,
     "h1": "「제습기 어디 브랜드가 좋아?」",
     "fold": {},
-    "docH": 2844,
+    "docH": 2940,
     "width": 414,
     "errors": []
    },
@@ -2260,7 +2260,7 @@
     "fontSerif": true,
     "h1": "「제습기 어디 브랜드가 좋아?」",
     "fold": {},
-    "docH": 2030,
+    "docH": 2099,
     "width": 768,
     "errors": []
    },
@@ -2318,7 +2318,7 @@
     "fontSerif": true,
     "h1": "「제습기 어디 브랜드가 좋아?」",
     "fold": {},
-    "docH": 2030,
+    "docH": 2099,
     "width": 1024,
     "errors": []
    },
@@ -2376,7 +2376,7 @@
     "fontSerif": true,
     "h1": "「제습기 어디 브랜드가 좋아?」",
     "fold": {},
-    "docH": 2030,
+    "docH": 2099,
     "width": 1280,
     "errors": []
    },
@@ -2434,7 +2434,7 @@
     "fontSerif": true,
     "h1": "「제습기 어디 브랜드가 좋아?」",
     "fold": {},
-    "docH": 2030,
+    "docH": 2099,
     "width": 1440,
     "errors": []
    }
@@ -2494,7 +2494,7 @@
     "fontSerif": true,
     "h1": "「가열식 가습기 추천해 줘」",
     "fold": {},
-    "docH": 3486,
+    "docH": 3620,
     "width": 320,
     "errors": []
    },
@@ -2552,7 +2552,7 @@
     "fontSerif": true,
     "h1": "「가열식 가습기 추천해 줘」",
     "fold": {},
-    "docH": 3013,
+    "docH": 3128,
     "width": 360,
     "errors": []
    },
@@ -2610,7 +2610,7 @@
     "fontSerif": true,
     "h1": "「가열식 가습기 추천해 줘」",
     "fold": {},
-    "docH": 2946,
+    "docH": 3061,
     "width": 375,
     "errors": []
    },
@@ -2668,7 +2668,7 @@
     "fontSerif": true,
     "h1": "「가열식 가습기 추천해 줘」",
     "fold": {},
-    "docH": 2861,
+    "docH": 2956,
     "width": 390,
     "errors": []
    },
@@ -2726,7 +2726,7 @@
     "fontSerif": true,
     "h1": "「가열식 가습기 추천해 줘」",
     "fold": {},
-    "docH": 2821,
+    "docH": 2917,
     "width": 414,
     "errors": []
    },
@@ -2784,7 +2784,7 @@
     "fontSerif": true,
     "h1": "「가열식 가습기 추천해 줘」",
     "fold": {},
-    "docH": 2026,
+    "docH": 2096,
     "width": 768,
     "errors": []
    },
@@ -2842,7 +2842,7 @@
     "fontSerif": true,
     "h1": "「가열식 가습기 추천해 줘」",
     "fold": {},
-    "docH": 2026,
+    "docH": 2096,
     "width": 1024,
     "errors": []
    },
@@ -2900,7 +2900,7 @@
     "fontSerif": true,
     "h1": "「가열식 가습기 추천해 줘」",
     "fold": {},
-    "docH": 2026,
+    "docH": 2096,
     "width": 1280,
     "errors": []
    },
@@ -2958,7 +2958,7 @@
     "fontSerif": true,
     "h1": "「가열식 가습기 추천해 줘」",
     "fold": {},
-    "docH": 2026,
+    "docH": 2096,
     "width": 1440,
     "errors": []
    }
@@ -3012,7 +3012,7 @@
     "fontSerif": true,
     "h1": "공기청정기 및 냉난방 가전",
     "fold": {},
-    "docH": 2862,
+    "docH": 2996,
     "width": 320,
     "errors": []
    },
@@ -3064,7 +3064,7 @@
     "fontSerif": true,
     "h1": "공기청정기 및 냉난방 가전",
     "fold": {},
-    "docH": 2664,
+    "docH": 2779,
     "width": 360,
     "errors": []
    },
@@ -3116,7 +3116,7 @@
     "fontSerif": true,
     "h1": "공기청정기 및 냉난방 가전",
     "fold": {},
-    "docH": 2602,
+    "docH": 2717,
     "width": 375,
     "errors": []
    },
@@ -3168,7 +3168,7 @@
     "fontSerif": true,
     "h1": "공기청정기 및 냉난방 가전",
     "fold": {},
-    "docH": 2536,
+    "docH": 2631,
     "width": 390,
     "errors": []
    },
@@ -3220,7 +3220,7 @@
     "fontSerif": true,
     "h1": "공기청정기 및 냉난방 가전",
     "fold": {},
-    "docH": 2497,
+    "docH": 2592,
     "width": 414,
     "errors": []
    },
@@ -3272,7 +3272,7 @@
     "fontSerif": true,
     "h1": "공기청정기 및 냉난방 가전",
     "fold": {},
-    "docH": 1987,
+    "docH": 2057,
     "width": 768,
     "errors": []
    },
@@ -3324,7 +3324,7 @@
     "fontSerif": true,
     "h1": "공기청정기 및 냉난방 가전",
     "fold": {},
-    "docH": 1987,
+    "docH": 2057,
     "width": 1024,
     "errors": []
    },
@@ -3376,7 +3376,7 @@
     "fontSerif": true,
     "h1": "공기청정기 및 냉난방 가전",
     "fold": {},
-    "docH": 1987,
+    "docH": 2057,
     "width": 1280,
     "errors": []
    },
@@ -3428,7 +3428,7 @@
     "fontSerif": true,
     "h1": "공기청정기 및 냉난방 가전",
     "fold": {},
-    "docH": 1987,
+    "docH": 2057,
     "width": 1440,
     "errors": []
    }
