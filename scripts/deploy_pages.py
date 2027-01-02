@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
-"""public/ 정적 사이트를 Cloudflare Pages 프로젝트(water-clock)에 직접 업로드한다.
+"""public/ 정적 사이트 + worker/worker.js(Pages Function)를 Cloudflare Pages 프로젝트(water-clock)에 직접 업로드한다.
 
 환경변수
-  CLOUDFLARE_API_TOKEN   Pages 편집 권한 토큰 (저장소에 값 없음)
+  CLOUDFLARE_API_TOKEN   Pages/Workers 편집 권한 토큰 (저장소에 값 없음)
   CLOUDFLARE_ACCOUNT_ID  Cloudflare 계정 ID
   CF_PAGES_PROJECT       Pages 프로젝트 이름 (기본: water-clock)
 
-이 저장소는 Worker가 없다. 화면은 빌드 타임 스냅샷(public/data/water-clock.json)만 읽고,
-GenRank API 키는 GitHub Actions 시크릿(snapshot.py --fetch)에만 쓴다.
+worker/worker.js 는 Pages Functions Advanced Mode `_worker.js` 로 함께 올라가고,
+worker/routes.json 으로 /api/* 경로만 함수를 탄다. 함수는 같은 도메인의
+/api/snapshot · /api/health 를 받아 https://www.genrank.com/api/v2 를
+Authorization: Bearer env.GENRANK_API_KEY 로 호출한다.
+API 키(GENRANK_API_KEY)는 이 스크립트가 다루지 않는다. Cloudflare Pages 프로젝트의
+secret_text 환경변수로 한 번 설정해 두면 Pages Function 이 env.GENRANK_API_KEY 로 읽는다.
+(KV 바인딩 WATER_CLOCK_KV 는 선택 — 없으면 Cache API 만으로 캐시한다.)
 
 실행: python3 scripts/deploy_pages.py
 """
@@ -30,6 +35,10 @@ TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
 ACCOUNT = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip()
 PROJECT = os.environ.get("CF_PAGES_PROJECT", "water-clock").strip()
 
+WORKER = os.path.join(ROOT, "worker", "worker.js")
+with open(os.path.join(ROOT, "worker", "routes.json"), encoding="utf-8") as _rf:
+    ROUTES = json.load(_rf)
+
 
 def api(method, path, body=None, ctype="application/json", token=None):
     req = urllib.request.Request(BASE + path, data=body, method=method)
@@ -49,7 +58,7 @@ def collect_assets():
         for n in sorted(names):
             full = os.path.join(dirpath, n)
             rel = "/" + os.path.relpath(full, PUBLIC).replace(os.sep, "/")
-            if rel in ("/_worker.js", "/_worker.bundle"):
+            if rel == "/_worker.js" or rel == "/_worker.bundle":
                 continue
             with open(full, "rb") as f:
                 data = f.read()
@@ -73,6 +82,7 @@ def collect_assets():
 
 
 def multipart(parts):
+    """parts: [(name, bytes, content_type, filename_or_None)] → (bytes, boundary)"""
     boundary = "----cfa" + uuid.uuid4().hex
     buf = io.BytesIO()
     for name, val, ct, filename in parts:
@@ -81,27 +91,46 @@ def multipart(parts):
         if filename:
             disp += '; filename="%s"' % filename
         buf.write((disp + "\r\n").encode())
-        if ct:
-            buf.write(("Content-Type: " + ct + "\r\n").encode())
-        buf.write(b"\r\n")
+        buf.write(("Content-Type: %s\r\n\r\n" % ct).encode())
         buf.write(val if isinstance(val, bytes) else val.encode())
         buf.write(b"\r\n")
     buf.write(("--" + boundary + "--\r\n").encode())
     return buf.getvalue(), boundary
 
 
+def build_worker_bundle():
+    """Pages Functions(_worker.js Advanced Mode)가 기대하는 _worker.bundle(멀티파트) 생성."""
+    with open(WORKER, "rb") as f:
+        code = f.read()
+    meta = {
+        "main_module": "_worker.js",
+        "bindings": [],
+        "compatibility_date": "2026-12-21",
+        "compatibility_flags": [],
+    }
+    body, _ = multipart([
+        ("metadata", json.dumps(meta), "application/json", None),
+        ("_worker.js", code, "application/javascript+module", "_worker.js"),
+    ])
+    return body
+
+
 def main():
     if not TOKEN or not ACCOUNT:
         sys.exit("CLOUDFLARE_API_TOKEN · CLOUDFLARE_ACCOUNT_ID 환경변수가 필요합니다.")
+
+    # 프로젝트가 없으면 만든다
     proj = api("GET", "/accounts/%s/pages/projects/%s" % (ACCOUNT, PROJECT))
     if not proj.get("success"):
         created = api("POST", "/accounts/%s/pages/projects" % ACCOUNT,
                       json.dumps({"name": PROJECT, "production_branch": "main"}).encode())
         if not created.get("success"):
-            sys.exit("프로젝트 생성 실패: %s %s" % (created, proj.get("_body") or proj))
+            sys.exit("프로젝트 생성 실패: %s" % created)
+
     jwt = api("GET", "/accounts/%s/pages/projects/%s/upload-token" % (ACCOUNT, PROJECT)).get("result", {}).get("jwt")
     if not jwt:
         sys.exit("업로드 토큰을 받지 못했습니다.")
+
     assets = collect_assets()
     missing = api("POST", "/pages/assets/check-missing",
                   json.dumps({"hashes": [a["hash"] for a in assets]}).encode(), token=jwt).get("result", [])
@@ -120,12 +149,16 @@ def main():
               json.dumps({"hashes": [a["hash"] for a in assets]}).encode(), token=jwt)
     if not ups.get("success"):
         print("warn: upsert-hashes", ups, file=sys.stderr)
+
     manifest = {a["path"]: a["hash"] for a in assets}
+    bundle = build_worker_bundle()
     commit = os.environ.get("GITHUB_SHA", "")[:12] or "local"
     body, boundary = multipart([
         ("manifest", json.dumps(manifest), "application/json", None),
         ("branch", "main", "text/plain", None),
         ("commit_message", "deploy %s (%d files)" % (commit, len(assets)), "text/plain", None),
+        ("_routes.json", json.dumps(ROUTES), "application/json", None),
+        ("_worker.bundle", bundle, "application/octet-stream", "_worker.bundle"),
     ])
     res = api("POST", "/accounts/%s/pages/projects/%s/deployments" % (ACCOUNT, PROJECT),
               body, ctype="multipart/form-data; boundary=" + boundary)

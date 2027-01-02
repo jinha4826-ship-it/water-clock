@@ -289,6 +289,7 @@ def top_bar(inner_right=None):
 def footer():
     return (
         '<footer class="foot">'
+        '<p class="live-state" id="liveState">불러오는 중… GenRank.com API v2 /api/snapshot</p>'
         f'<p><b>물 시계</b> — 폰이 제습기·가열식 가습기의 물통이 됩니다. 숫자 출처: '
         f'<a href="{esc(DEH["question"]["url"])}">GenRank.com 「{esc(DEH["question"]["text"])}」</a> · '
         f'<a href="{esc(HUM["question"]["url"])}">「{esc(HUM["question"]["text"])}」</a> · '
@@ -430,8 +431,11 @@ def method_section():
         '<li><code>GET /api/v2/categories/products-home-air?language=ko</code> → 카테고리</li>'
         '<li><code>GET /api/v2/runs?language=ko&amp;weeks=6</code> · <code>/api/v2/models?language=ko</code></li>'
         '</ul>'
-        '<p class="small">키는 저장소에 없습니다. 주간 GitHub Actions가 <code>GENRANK_API_KEY</code> 시크릿으로 빌드 타임에만 호출해 '
-        '<code>public/data/water-clock.json</code> 스냅샷을 커밋합니다. 화면은 그 정적 JSON만 읽습니다.</p>'
+        '<p class="small">화면(<code>public/app.js</code>)은 같은 도메인의 Pages Function <code>/api/snapshot</code>'
+        '(<code>worker/worker.js</code>)을 부릅니다. 함수가 <code>Authorization: Bearer env.GENRANK_API_KEY</code>로 위 경로를 '
+        '실시간 호출해 답 원문에서 숫자를 읽고 계산한 뒤 Cache API(1시간)·KV(<code>WATER_CLOCK_KV</code>, 6시간 신선·8일 TTL)에 저장합니다. '
+        '함수가 실패하면 화면은 <code>/data/water-clock.json</code> 정적 스냅샷으로 폴백합니다. '
+        '주간 GitHub Actions가 같은 스냅샷을 커밋하고, 키는 Pages secret·Actions 시크릿에만 있습니다.</p>'
         '</div></div>'
         '<table class="ledger-table method-table" style="margin-top:12px">'
         '<tr><th>측정 질문</th><th style="text-align:left">GenRank.com 질문 페이지 · 측정 주 · 답 수</th></tr>'
@@ -454,10 +458,11 @@ def method_section():
 def stage_block(mode_key, model):
     f = stage_facts(model, mode_key)
     label = MODES[mode_key]["label"]
+    # 첫 화면 한 줄 = 이 서비스가 무엇을 하는지 (발견 수치는 바로 아래 Found 절에)
     mode_hook = (
-        f'AI 추천 답 {DEH["stats"]["answers_total"]}개 중 밤새 버팀·비움 횟수를 계산한 답 <b>0개</b> · 제습기 {DEH["stats"]["models_calculated"]}개 중 <b>{DEH["stats"]["fail_8h"]}개</b>가 밤 8시간 못 버팀'
+        'AI가 추천한 제습기가 밤 8시간을 버틸지, 물통이 차서 멈추는 시각을 계산합니다.'
         if mode_key == "dehumidifier" else
-        f'가열식 가습기 답 {HUM["stats"]["answers_total"]}개 중 물통·가습량을 숫자로 말한 답 {HUM["stats"]["answers_calculating_both"]}개 · {HUM["stats"]["models_calculated"]}개 중 <b>{HUM["stats"]["fail_8h"]}개</b>가 밤 8시간 못 버팀'
+        'AI가 추천한 가열식 가습기 물통이 몇 시에 비는지 계산합니다.'
     )
     opts = "".join(
         f'<option value="{esc(m["id"])}"{" selected" if m["id"] == model["id"] else ""}>{esc(m["name"])} — {m["duration_h"]:.1f}h</option>'
@@ -478,6 +483,7 @@ def stage_block(mode_key, model):
         f'<div><span class="badge {"fail" if f["verdict"] == "fail" else ""}" id="verdictBadge">{esc(f["badge"])}</span></div>'
         '</div>'
         '</div>'
+        + next_actions_html(mode_key, model) +
         f'<p class="progress-line" id="progressLine" aria-live="polite">{f["progress"]}</p>'
         '<div class="controls">'
         f'<select class="model-select" id="modelSel" aria-label="{esc(label)} 모델">{opts}</select>'
@@ -490,15 +496,37 @@ def stage_block(mode_key, model):
         '</div></div>'
         '<button type="button" class="btn-primary" id="runBtn">밤 8시간 켜기</button>'
         '</div>'
-        '<p class="ics-row"><button type="button" class="link-btn" id="icsBtn">물통 참 15분 전 캘린더 알림 (.ics)</button>'
-        '<span class="muted" id="icsNote">02:26에 울림 · 기기 캘린더에 추가</span></p>'
         '<div id="note" class="note" hidden></div>'
         '</section>'
     )
 
 
+def next_actions_html(mode_key, model):
+    """멈춤 시각 결과 바로 아래 '다음 행동' — 같은 밤 버티는 대안 모델 · .ics 알림 · 비교표 · 제조사 제원."""
+    md = MODES[mode_key]
+    alts = [m for m in md["models"] if m["duration_min"] >= 480 and m["id"] != model["id"]]
+    chips = " ".join(
+        f'<button type="button" class="na-chip" data-pick-model="{esc(m["id"])}">{esc(m["name"])} · {m["duration_h"]:.1f}h</button>'
+        for m in alts)
+    q = md["question"]
+    return (
+        '<div class="next-actions" id="nextActions">'
+        '<p class="na-head">다음 행동</p>'
+        f'<p class="na-alt" id="naAlt"><span class="na-label">같은 밤 8시간 버티는 대안:</span> {chips} '
+        f'<a class="na-more" href="#rack">물통 {len(md["models"])}개 나란히 비교 ↓</a></p>'
+        '<p class="ics-row"><button type="button" class="link-btn" id="icsBtn">물통 참 15분 전 캘린더 알림 내려받기 (.ics)</button>'
+        '<span class="muted" id="icsNote">02:26에 울림 · 기기 캘린더에 추가</span></p>'
+        '<p class="na-links">'
+        f'<a href="/d/{esc(model["id"])}/" id="naSpec">제조사 제원·계산 근거 보기</a>'
+        f' · <a href="{esc(q["url"])}" id="naSrc" rel="noopener">GenRank.com 질문 원문</a>'
+        f' · <a href="#rack" id="naRack">물통 {len(md["models"])}개 비교표</a>'
+        '</p></div>'
+    )
+
+
 def footer_notes():
     return (
+        '<p class="live-state" id="liveState">불러오는 중… GenRank.com API v2 /api/snapshot</p>'
         '<p class="small" style="margin-top:14px">AI 답 원문의 모델명·숫자를 그대로 옮기고, 물통·소비전력은 제조사 공표 스펙과 대조했습니다. '
         f'측정 주 {esc(DEH["question"]["week_start"])} · 출처 <a href="https://www.genrank.com/ko-kr">GenRank.com</a>. '
         'AI 추천 횟수는 품질 순위가 아닙니다.</p>'

@@ -1,6 +1,7 @@
 /* 「물 시계」 — 첫 화면 물통 애니메이션·모델 전환·저장·.ics·전기요금.
    정적 HTML(첫 화면 기본값 = 신일 슬림 13L · 02:41)을 그대로 두고, 이 파일이 상호작용만 맡는다.
-   스냅샷은 /data/water-clock.json 을 불러오고, 실패·느림·빈 결과는 배너와 '다시 시도'로 처리한다. */
+   데이터는 같은 도메인의 Pages Function /api/snapshot(worker/worker.js → GenRank.com API v2 실시간 호출)을
+   먼저 부르고, 실패하면 정적 스냅샷 /data/water-clock.json 으로 폴백한다. 느림·오류·빈 결과는 배너와 '다시 시도'로 처리한다. */
 (function () {
   "use strict";
   var PREFS_KEY = "water-clock-prefs-v1";
@@ -239,14 +240,9 @@
     var stats = md.stats || {};
     var hook = $("hook");
     if (hook) {
-      if (state.mode === "dehumidifier") {
-        hook.innerHTML = "AI 추천 답 " + stats.answers_total + "개 중 밤새 버팀·비움 횟수를 계산한 답 <b>" +
-          stats.answers_stating_empties + "개</b> · 제습기 " + stats.models_calculated + "개 중 <b>" +
-          stats.fail_8h + "개</b>가 밤 8시간 못 버팀";
-      } else {
-        hook.innerHTML = "가열식 가습기 답 " + stats.answers_total + "개 중 물통·가습량을 숫자로 말한 답 " +
-          stats.answers_calculating_both + "개 · " + stats.models_calculated + "개 중 <b>" + stats.fail_8h + "개</b>가 밤 8시간 못 버팀";
-      }
+      hook.innerHTML = state.mode === "dehumidifier"
+        ? "AI가 추천한 제습기가 밤 8시간을 버틸지, 물통이 차서 멈추는 시각을 계산합니다."
+        : "AI가 추천한 가열식 가습기 물통이 몇 시에 비는지 계산합니다.";
     }
     if ($("modelName")) $("modelName").textContent = model.name;
     if ($("modelNo")) $("modelNo").textContent = model.model_no || "";
@@ -257,6 +253,7 @@
     if (!opts.keepProgress && $("progressLine")) $("progressLine").innerHTML = f.progress;
     if ($("tankCap")) $("tankCap").textContent = "물통 " + fmtL(model.tank_l) + " · " + (md.label || "");
     paintTank(model, f.frac, stopLabelOf(f));
+    renderNextActions(model, f);
     var sel = $("modelSel");
     if (sel) {
       if (opts.rebuildSelect !== false) {
@@ -294,6 +291,33 @@
       var rb = document.querySelector('[data-rack-block="' + state.mode + '"]');
       if (rb) rb.hidden = true;
     }
+  }
+
+  // ── 다음 행동: 같은 밤 버티는 대안 모델 · 비교표 · 제조사 제원 · GenRank 질문 ──
+  function renderNextActions(model, f) {
+    var alt = $("naAlt");
+    if (!alt) return;
+    var nightMin = state.nightH * 60;
+    var list = models(state.mode);
+    var alts = list.filter(function (m) { return m.duration_min >= nightMin && m.id !== model.id; });
+    var html = '<span class="na-label">같은 밤 ' + state.nightH + '시간 버티는 대안:</span> ';
+    if (alts.length) {
+      html += alts.map(function (m) {
+        return '<button type="button" class="na-chip" data-pick-model="' + esc(m.id) + '">' + esc(m.name) + ' · ' + m.duration_h.toFixed(1) + 'h</button>';
+      }).join(" ");
+    } else if (f.verdict !== "fail") {
+      html += '<span class="muted">이 모델이 밤 ' + state.nightH + '시간을 버팁니다</span>';
+    } else {
+      html += '<span class="muted">이 목록에서 밤 ' + state.nightH + '시간을 버티는 모델이 없습니다</span>';
+    }
+    html += ' <a class="na-more" href="#rack">물통 ' + list.length + '개 나란히 비교 ↓</a>';
+    alt.innerHTML = html;
+    var spec = $("naSpec");
+    if (spec) spec.setAttribute("href", "/d/" + model.id + "/");
+    var src = $("naSrc");
+    if (src && modeData() && modeData().question) src.setAttribute("href", modeData().question.url);
+    var rack = $("naRack");
+    if (rack) rack.textContent = "물통 " + list.length + "개 비교표";
   }
 
   function renderLedger(model) {
@@ -403,7 +427,15 @@
     setNote("캘린더 파일을 내려받았습니다 — " + model.name + " 물통이 " + ics.stop + "에 찹니다. 알림은 15분 전(" + fmtClock(parseStart(state.bedtime) + model.duration_min - 15) + ")에 울립니다. 받은 .ics를 열어 캘린더에 추가하세요.", {});
   }
 
-  // ── 스냅샷 불러오기 (느림·오류·빈 결과) ──
+  // ── 스냅샷 불러오기: /api/snapshot(실시간 API v2) → 실패 시 /data/water-clock.json 정적 폴백 ──
+  var API_URL = "/api/snapshot";
+  var STATIC_URL = "/data/water-clock.json";
+  function fetchJson(url, signal) {
+    return fetch(url, { cache: "no-store", signal: signal }).then(function (res) {
+      if (!res || !res.ok) throw new Error("HTTP " + (res ? res.status : "?") + " " + url);
+      return res.json();
+    });
+  }
   function loadData(silent) {
     var token = ++state.fetchToken;
     var params = new URLSearchParams(location.search);
@@ -423,15 +455,23 @@
     }, 6000);
     var ctrl = new AbortController();
     var hardT = setTimeout(function () { ctrl.abort(); }, 9000);
-    var fetcher = (forced === "error")
+    var delay = (forced === "error")
       ? Promise.reject(new Error("HTTP 503 (state=error 재현)"))
-      : (forced === "slow"
-        ? new Promise(function (res) { setTimeout(res, 7200); }).then(function () { return fetch("/data/water-clock.json", { cache: "no-store" }); })
-        : fetch("/data/water-clock.json", { cache: "no-store", signal: ctrl.signal }));
-    fetcher.then(function (res) {
-      if (!res || !res.ok) throw new Error("HTTP " + (res ? res.status : "?"));
-      return res.json();
-    }).then(function (j) {
+      : (forced === "slow" ? new Promise(function (res) { setTimeout(res, 7200); }) : Promise.resolve());
+    var fetcher = delay.then(function () {
+      // ① GenRank.com API v2 를 실시간으로 부르는 Pages Function /api/snapshot
+      return fetchJson(API_URL, ctrl.signal).then(function (j) {
+        state.source = "live";
+        state.fallbackReason = "";
+        return j;
+      }).catch(function (apiErr) {
+        // ② 실패하면 첫 HTML에 들어 있는 정적 스냅샷으로 폴백 (다시 시도 버튼으로 재요청)
+        state.source = "static";
+        state.fallbackReason = String((apiErr && apiErr.message) || apiErr).slice(0, 60);
+        return fetchJson(STATIC_URL, ctrl.signal).then(function (j) { j.live = null; return j; });
+      });
+    });
+    fetcher.then(function (j) {
       clearTimeout(slowT); clearTimeout(verySlowT); clearTimeout(hardT);
       if (token !== state.fetchToken) return;
       if (forced === "empty") j = { modes: { dehumidifier: { models: [] }, humidifier: { models: [] } } };
@@ -445,12 +485,23 @@
       state.empty = false;
       state.data = j;
       var week = j.modes.dehumidifier.question.week_start;
-      if (state.fetchedWeek && state.fetchedWeek !== week) {
+      if (state.source === "live" && j.live && j.live.source) {
+        setNote("GenRank.com API v2 실시간 응답으로 방금 계산했습니다 · 측정 주 " + week + " · 출처 GenRank.com", {});
+      } else if (state.fetchedWeek && state.fetchedWeek !== week) {
         setNote("새 측정 주(" + week + ") 스냅샷을 불러왔습니다.", {});
+      } else if (state.source === "static" && state.fallbackReason) {
+        setNote("실시간 API(/api/snapshot) 응답이 없어 정적 스냅샷으로 표시합니다 (" + state.fallbackReason + ").", { retry: true });
       } else {
         setNote("");
       }
       state.fetchedWeek = week;
+      var live = $("liveState");
+      if (live) {
+        var when = (state.source === "live" && j.live && j.live.fetched_at) ? String(j.live.fetched_at).slice(0, 16).replace("T", " ") + " UTC" : "";
+        live.textContent = state.source === "live"
+          ? "실시간 · GenRank.com API v2 응답으로 방금 계산 · 측정 주 " + week + " · " + when
+          : "정적 스냅샷 · " + String((j.site && j.site.generated_at) || "").slice(0, 10) + " 생성 · 측정 주 " + week;
+      }
       if (!currentModel() || models(state.mode).every(function (m) { return m.id !== state.modelId[state.mode]; })) {
         state.modelId[state.mode] = models(state.mode)[0].id;
       }
@@ -510,6 +561,19 @@
       if (chip) {
         var n = parseInt(chip.getAttribute("data-night"), 10);
         if ([6, 8, 10].indexOf(n) >= 0 && n !== state.nightH) { state.nightH = n; saveAndRender(true); }
+        return;
+      }
+      var pick = t.closest("[data-pick-model]");
+      if (pick) {
+        var pid = pick.getAttribute("data-pick-model");
+        if (pid && models(state.mode).some(function (x) { return x.id === pid; })) {
+          state.modelId[state.mode] = pid;
+          savePrefs();
+          render();
+          var stg = $("stage");
+          if (stg && stg.scrollIntoView) stg.scrollIntoView({ behavior: "smooth", block: "start" });
+          runTank();
+        }
         return;
       }
       var row = t.closest(".rack-row");

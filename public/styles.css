@@ -137,6 +137,22 @@ svg.tank.is-running .drop { animation: drop-fall 1.1s linear infinite; }
 }
 .link-btn:hover { color: var(--ink); }
 
+/* ── 다음 행동 — 멈춤 시각 결과 바로 아래: 같은 밤 버티는 대안 · .ics 알림 · 비교표 · 제조사 제원 ── */
+.next-actions { margin-top: 6px; padding-top: 5px; border-top: 1px solid var(--rule); }
+.na-head { margin: 0 0 2px; font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.08em; color: var(--water-deep); text-transform: uppercase; }
+.na-alt { margin: 0; font-size: 12.5px; line-height: 1.8; color: var(--ink); }
+.na-label { color: var(--muted); }
+.na-chip {
+  display: inline-block; min-height: 36px; margin: 0 3px 3px 0; padding: 5px 9px; border: 1px solid var(--water);
+  border-radius: 2px; background: var(--paper-2); color: var(--water-deep); font-size: 12.5px; font-weight: 700; line-height: 1.3;
+}
+.na-chip:hover { background: var(--water); color: #fff; }
+.na-more { font-size: 12.5px; color: var(--water-deep); white-space: nowrap; }
+.next-actions .ics-row { margin: 0; }
+.na-links { margin: 0; font-size: 12.5px; line-height: 1.7; }
+.na-links a { color: var(--water-deep); }
+.live-state { margin: 0 0 8px; font-family: var(--mono); font-size: 11px; color: var(--water-deep); }
+
 .note {
   margin: 10px 0 0; padding: 9px 11px; border-left: 3px solid var(--water); background: var(--paper-2);
   font-size: 13px; line-height: 1.5;
